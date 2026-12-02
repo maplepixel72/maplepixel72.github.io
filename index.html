@@ -1,0 +1,1291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91砰砰动漫网_新番追更与国漫解析_番剧分类与观看指南</title>
+<meta name="description" content="91砰砰动漫网是一个聚焦新番追更与国漫解析的视频品牌站点，提供番剧分类索引、最新更新动态、深度类型解析、观看顺序指南与社区评论，适合追番观众和新入坑的动漫爱好者。">
+<meta name="keywords" content="新番追更,国漫解析,番剧分类,追番指南,动漫社区">
+<style>
+:root{
+  --bg:#0d1220;
+  --bg-soft:#131a2c;
+  --panel:#182036;
+  --panel-2:#1e2740;
+  --line:#2a3450;
+  --line-soft:#232c46;
+  --txt:#e8ecf6;
+  --txt-2:#a8b3cc;
+  --txt-3:#7d89a6;
+  --brand:#ff5f6d;
+  --brand-2:#ffa45b;
+  --accent:#4fd1c5;
+  --accent-2:#7aa2ff;
+  --gold:#ffcc66;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --ann-h:38px;
+  --head-h:64px;
+  --max:1360px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ann-h) + var(--head-h) + 16px)}
+body{
+  margin:0;font-family:var(--font);background:var(--bg);color:var(--txt);
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 500px at 85% -10%, rgba(122,162,255,.13), transparent 60%),
+                   radial-gradient(700px 420px at 0% 0%, rgba(255,95,109,.12), transparent 55%);
+  background-repeat:no-repeat;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.2px}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ============ 吸顶公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;height:var(--ann-h);
+  display:flex;align-items:center;gap:14px;
+  padding:0 20px;font-size:13px;
+  background:linear-gradient(90deg,#ff5f6d,#ff8a4b 55%,#ffb347);
+  color:#1a0f12;font-weight:700;overflow:hidden;
+  box-shadow:0 2px 12px rgba(255,95,109,.25);
+}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:#1a0f12;flex:0 0 auto;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.announce-list{display:flex;gap:26px;white-space:nowrap;overflow:hidden;flex:1;min-width:0}
+.announce-list span{display:inline-flex;align-items:center;gap:6px}
+.announce-list b{background:rgba(26,15,18,.16);padding:1px 7px;border-radius:20px;font-size:11px}
+.announce-more{flex:0 0 auto;font-size:12px;border-bottom:1px solid rgba(26,15,18,.4)}
+
+/* ============ 吸顶页头 ============ */
+.header{
+  position:sticky;top:var(--ann-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(13,18,32,.88);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;height:100%;
+  display:flex;align-items:center;gap:22px;padding:0 20px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo-mark{width:34px;height:34px;flex:0 0 auto}
+.logo-text{font-size:19px;font-weight:900;letter-spacing:.5px;white-space:nowrap}
+.logo-text em{font-style:normal;background:linear-gradient(92deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav{display:flex;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  padding:7px 12px;border-radius:20px;font-size:14px;color:var(--txt-2);
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover{color:var(--txt);background:var(--panel)}
+.nav a.on{color:#fff;background:linear-gradient(92deg,rgba(255,95,109,.9),rgba(255,138,75,.85))}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:190px;height:34px;border-radius:20px;border:1px solid var(--line);
+  background:var(--panel);color:var(--txt);padding:0 36px 0 14px;font-size:13px;
+}
+.search-box input::placeholder{color:var(--txt-3)}
+.search-box input:focus{border-color:var(--accent);outline:none}
+.search-box .ico{position:absolute;right:12px;width:14px;height:14px;opacity:.6;pointer-events:none}
+.btn-ghost{
+  height:34px;padding:0 14px;border-radius:20px;font-size:13px;font-weight:700;
+  border:1px solid var(--line);background:transparent;color:var(--txt-2);white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.search-feedback{
+  display:none;font-size:12px;color:var(--gold);white-space:nowrap;
+}
+.search-feedback.show{display:block}
+
+/* ============ 容器 ============ */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line-soft);
+  background:linear-gradient(180deg,rgba(30,39,64,.55),transparent 70%);
+}
+.hero-inner{
+  max-width:var(--max);margin:0 auto;padding:52px 20px 46px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:44px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:700;color:var(--brand-2);
+  background:rgba(255,164,91,.12);border:1px solid rgba(255,164,91,.32);
+  padding:5px 13px;border-radius:20px;margin-bottom:18px;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(30px,4.6vw,52px);line-height:1.12;
+  letter-spacing:-.5px;margin-bottom:18px;
+}
+.hero h1 .grad{background:linear-gradient(92deg,var(--brand) 10%,var(--brand-2) 60%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-desc{font-size:15.5px;color:var(--txt-2);max-width:560px;margin-bottom:24px}
+.hero-desc b{color:var(--brand-2);font-weight:700}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn-main{
+  display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 24px;
+  border-radius:24px;font-size:14.5px;font-weight:800;border:0;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));color:#1a0f12;
+  box-shadow:0 8px 22px rgba(255,95,109,.28);transition:.18s;
+}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,95,109,.38)}
+.btn-sub{
+  display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;
+  border-radius:24px;font-size:14.5px;font-weight:700;
+  border:1px solid var(--line);color:var(--txt);background:var(--panel);transition:.18s;
+}
+.btn-sub:hover{border-color:var(--accent);color:var(--accent)}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats div{font-size:12px;color:var(--txt-3)}
+.hero-stats strong{display:block;font-size:22px;color:var(--txt);font-weight:900;letter-spacing:-.3px}
+.hero-stats strong i{font-style:normal;font-size:13px;color:var(--brand-2);margin-left:2px}
+
+/* 首屏视觉构图 */
+.hero-art{position:relative;height:340px}
+.art-frame{
+  position:absolute;inset:0;border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);background:linear-gradient(160deg,#1d2640,#121a2c);
+  box-shadow:var(--shadow);
+}
+.art-frame svg{width:100%;height:100%;display:block}
+.art-badge{
+  position:absolute;left:16px;top:16px;z-index:2;
+  background:rgba(13,18,32,.78);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:12px;color:var(--txt-2);backdrop-filter:blur(6px);
+}
+.art-badge b{display:block;color:var(--txt);font-size:14px;font-weight:800}
+.art-card{
+  position:absolute;right:14px;bottom:14px;z-index:2;width:190px;
+  background:rgba(13,18,32,.86);border:1px solid var(--line);border-radius:12px;
+  padding:12px 14px;backdrop-filter:blur(8px);
+}
+.art-card h4{font-size:13px;margin-bottom:8px;color:var(--gold)}
+.art-card li{font-size:12px;color:var(--txt-2);display:flex;justify-content:space-between;gap:8px;padding:3px 0}
+.art-card li span:last-child{color:var(--accent);font-variant-numeric:tabular-nums}
+
+/* ============ 主体三栏门户 ============ */
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:26px;padding:34px 0 20px;
+  align-items:start;
+}
+/* 左频道索引 */
+.channels{
+  position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:16px 12px;
+}
+.channels h2{font-size:12px;color:var(--txt-3);letter-spacing:1.5px;padding:0 8px 10px;font-weight:700}
+.channels a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:8px 10px;border-radius:8px;font-size:13.5px;color:var(--txt-2);transition:.15s;
+}
+.channels a:hover{background:var(--panel-2);color:var(--txt)}
+.channels a i{font-style:normal;font-size:11px;color:var(--txt-3)}
+.channels .grp{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line-soft)}
+
+/* 中间主内容 */
+.main{min-width:0;display:flex;flex-direction:column;gap:34px}
+.section{scroll-margin-top:120px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{font-size:20px;display:flex;align-items:center;gap:10px}
+.sec-head h2::before{content:"";width:4px;height:19px;border-radius:3px;background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.sec-head .sub{font-size:12.5px;color:var(--txt-3);font-weight:400}
+.sec-more{font-size:12.5px;color:var(--accent);white-space:nowrap}
+.sec-more:hover{text-decoration:underline}
+
+/* 领域概览 */
+.overview{
+  background:linear-gradient(140deg,rgba(30,39,64,.9),rgba(19,26,44,.9));
+  border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;
+}
+.overview p{font-size:14.5px;color:var(--txt-2);margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--txt);font-weight:700}
+.overview .hl{color:var(--brand-2);font-weight:700}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,95,109,.45);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-thumb .rank{
+  position:absolute;left:10px;top:10px;background:rgba(13,18,32,.82);
+  border:1px solid var(--line);border-radius:20px;padding:2px 9px;font-size:11px;
+  color:var(--gold);font-weight:800;backdrop-filter:blur(4px);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{font-size:15px;line-height:1.4}
+.card-body h3 a:hover{color:var(--brand-2)}
+.card-tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11px;padding:2px 8px;border-radius:20px;
+  background:rgba(122,162,255,.13);color:#9fb6ff;border:1px solid rgba(122,162,255,.22);
+  white-space:nowrap;
+}
+.tag.hot{background:rgba(255,95,109,.13);color:#ff8b95;border-color:rgba(255,95,109,.28)}
+.tag.mint{background:rgba(79,209,197,.12);color:#6fe0d4;border-color:rgba(79,209,197,.25)}
+.card-desc{font-size:12.5px;color:var(--txt-2);line-height:1.65;flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.5px;color:var(--txt-3);border-top:1px dashed var(--line-soft);padding-top:9px;
+}
+.card-meta .score{color:var(--gold);font-weight:800}
+
+/* 最新更新条 */
+.updates{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.updates li{
+  display:flex;align-items:center;gap:14px;padding:12px 18px;
+  border-bottom:1px solid var(--line-soft);font-size:13.5px;transition:.15s;
+}
+.updates li:last-child{border-bottom:0}
+.updates li:hover{background:var(--panel-2)}
+.upd-time{flex:0 0 76px;font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums}
+.upd-name{flex:0 0 auto;font-weight:700;color:var(--txt)}
+.upd-text{color:var(--txt-2);min-width:0;flex:1;font-size:13px}
+.upd-ep{flex:0 0 auto;font-size:11px;color:var(--gold);border:1px solid rgba(255,204,102,.3);border-radius:20px;padding:1px 8px}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px}
+.cat{
+  display:flex;flex-direction:column;gap:5px;padding:15px 16px;
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-s);
+  transition:.18s;position:relative;overflow:hidden;
+}
+.cat::after{
+  content:"";position:absolute;right:-18px;top:-18px;width:52px;height:52px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,95,109,.22),transparent 70%);
+}
+.cat:hover{border-color:var(--brand);transform:translateY(-2px)}
+.cat b{font-size:14.5px}
+.cat span{font-size:11.5px;color:var(--txt-3)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:28px 30px;
+}
+.article h3{font-size:16.5px;margin:22px 0 10px;color:var(--brand-2);display:flex;gap:8px;align-items:baseline}
+.article h3:first-child{margin-top:0}
+.article h3 em{font-style:normal;font-size:12px;color:var(--txt-3);font-weight:600}
+.article p{font-size:14px;color:var(--txt-2);margin-bottom:11px;line-height:1.85}
+.article strong{color:var(--txt);font-weight:700}
+.article ul{margin:6px 0 14px;display:flex;flex-direction:column;gap:7px}
+.article ul li{
+  font-size:13.5px;color:var(--txt-2);padding-left:20px;position:relative;line-height:1.75;
+}
+.article ul li::before{
+  content:"";position:absolute;left:4px;top:9px;width:6px;height:6px;border-radius:2px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.article .quote{
+  border-left:3px solid var(--brand);background:rgba(255,95,109,.07);
+  padding:12px 16px;border-radius:0 10px 10px 0;font-size:13.5px;color:var(--txt-2);margin:14px 0;
+}
+
+/* 体验指南 步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-s);
+  padding:18px 18px 16px;position:relative;
+}
+.step .num{
+  font-size:26px;font-weight:900;line-height:1;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:8px;display:block;
+}
+.step h4{font-size:14.5px;margin-bottom:7px}
+.step p{font-size:12.5px;color:var(--txt-2);line-height:1.7}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-s);
+  overflow:hidden;transition:.18s;
+}
+.faq details[open]{border-color:rgba(255,95,109,.4)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:14px 44px 14px 18px;position:relative;
+  font-size:14px;font-weight:700;color:var(--txt);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:18px;color:var(--brand-2);font-weight:400;
+}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 18px 16px;font-size:13.5px;color:var(--txt-2);line-height:1.8}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-s);
+  padding:14px 16px;display:flex;flex-direction:column;gap:7px;
+}
+.cmt-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  font-size:12px;font-weight:800;color:#0d1220;
+}
+.cmt-name{font-size:13px;font-weight:700}
+.cmt-time{font-size:11px;color:var(--txt-3);margin-left:auto;white-space:nowrap}
+.cmt-txt{font-size:12.5px;color:var(--txt-2);line-height:1.7}
+.cmt-txt b{color:var(--brand-2);font-weight:700}
+.cmt-like{font-size:11px;color:var(--txt-3);display:flex;gap:12px;margin-top:2px}
+
+/* 资讯 */
+.news{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-s);
+  padding:12px;transition:.18s;
+}
+.news-item:hover{border-color:rgba(79,209,197,.4)}
+.news-item img{width:100%;height:86px;object-fit:cover;border-radius:8px}
+.news-item h4{font-size:14px;margin-bottom:5px}
+.news-item h4 a:hover{color:var(--accent)}
+.news-item p{font-size:12.5px;color:var(--txt-2);line-height:1.65}
+.news-date{font-size:11px;color:var(--txt-3);margin-top:6px;display:block}
+
+/* 相关推荐 标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  font-size:13px;padding:7px 14px;border-radius:20px;
+  background:var(--panel);border:1px solid var(--line);color:var(--txt-2);transition:.16s;
+}
+.rel-tags a:hover{border-color:var(--accent);color:var(--accent);background:rgba(79,209,197,.08)}
+.rel-tags a b{color:var(--txt);font-weight:700}
+
+/* 榜单 */
+.board{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:8px 0;overflow:hidden;
+}
+.board li{
+  display:flex;align-items:center;gap:12px;padding:11px 18px;
+  border-bottom:1px solid var(--line-soft);font-size:13.5px;transition:.15s;
+}
+.board li:last-child{border-bottom:0}
+.board li:hover{background:var(--panel-2)}
+.board .no{
+  width:22px;height:22px;border-radius:6px;display:grid;place-items:center;
+  font-size:12px;font-weight:900;background:var(--panel-2);color:var(--txt-3);flex:0 0 auto;
+}
+.board li:nth-child(1) .no{background:linear-gradient(135deg,#ff5f6d,#ffa45b);color:#1a0f12}
+.board li:nth-child(2) .no{background:linear-gradient(135deg,#ffa45b,#ffcc66);color:#1a0f12}
+.board li:nth-child(3) .no{background:linear-gradient(135deg,#4fd1c5,#7aa2ff);color:#0d1220}
+.board .bn{font-weight:700;flex:1;min-width:0}
+.board .bt{font-size:11px;color:var(--txt-3);flex:0 0 auto}
+.board .bv{font-size:12px;color:var(--brand-2);font-weight:800;flex:0 0 auto;font-variant-numeric:tabular-nums}
+
+/* 右辅助栏 */
+.aside{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);display:flex;flex-direction:column;gap:18px}
+.aside-card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:16px 16px 14px;
+}
+.aside-card h3{
+  font-size:13px;color:var(--txt);margin-bottom:12px;display:flex;align-items:center;gap:7px;
+  padding-bottom:10px;border-bottom:1px dashed var(--line-soft);
+}
+.aside-card h3::before{content:"";width:3px;height:13px;border-radius:2px;background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.aside-list{display:flex;flex-direction:column;gap:11px}
+.aside-list li{display:flex;gap:10px;align-items:flex-start;font-size:12.5px}
+.aside-list .idx{
+  flex:0 0 18px;height:18px;border-radius:5px;background:var(--panel-2);
+  display:grid;place-items:center;font-size:11px;font-weight:900;color:var(--txt-3);
+}
+.aside-list li:nth-child(1) .idx{background:linear-gradient(135deg,#ff5f6d,#ffa45b);color:#1a0f12}
+.aside-list li:nth-child(2) .idx{background:rgba(255,164,91,.35);color:#ffcc66}
+.aside-list li:nth-child(3) .idx{background:rgba(79,209,197,.3);color:#6fe0d4}
+.aside-list a{color:var(--txt-2);line-height:1.55}
+.aside-list a:hover{color:var(--brand-2)}
+.aside-list .m{display:block;font-size:11px;color:var(--txt-3);margin-top:1px}
+.aside-tags{display:flex;flex-wrap:wrap;gap:7px}
+.aside-tags a{
+  font-size:11.5px;padding:4px 10px;border-radius:14px;
+  background:var(--panel-2);color:var(--txt-2);border:1px solid var(--line-soft);
+}
+.aside-tags a:hover{color:var(--accent);border-color:var(--accent)}
+.aside-note{font-size:11.5px;color:var(--txt-3);line-height:1.7;margin-top:10px}
+.aside-stat{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;color:var(--txt-2)}
+.aside-stat b{color:var(--gold);font-variant-numeric:tabular-nums}
+
+/* ============ 页尾 ============ */
+.footer{
+  margin-top:44px;border-top:1px solid var(--line-soft);
+  background:linear-gradient(180deg,rgba(19,26,44,.5),rgba(13,18,32,1));
+}
+.footer-inner{max-width:var(--max);margin:0 auto;padding:40px 20px 26px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:30px}
+.foot-brand p{font-size:12.5px;color:var(--txt-3);line-height:1.8;margin-top:12px;max-width:300px}
+.foot-col h4{font-size:13px;margin-bottom:12px;color:var(--txt)}
+.foot-col a{display:block;font-size:12.5px;color:var(--txt-3);padding:4px 0;transition:.15s}
+.foot-col a:hover{color:var(--brand-2)}
+.foot-bottom{
+  border-top:1px solid var(--line-soft);padding-top:18px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:var(--txt-3);
+}
+.foot-bottom span{line-height:1.7}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr)}
+  .aside{display:none}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding-top:40px}
+  .hero-art{height:290px;order:2}
+  .hero-desc{max-width:none}
+  .search-box input{width:150px}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr}
+  .channels{
+    position:static;display:flex;gap:8px;overflow-x:auto;padding:12px;
+    scrollbar-width:none;
+  }
+  .channels::-webkit-scrollbar{display:none}
+  .channels h2{display:none}
+  .channels a{white-space:nowrap;flex:0 0 auto;padding:7px 13px;background:var(--panel-2)}
+  .channels .grp{margin:0;padding:0;border:0;display:contents}
+  .channels a i{display:none}
+}
+@media (max-width:740px){
+  :root{--ann-h:34px;--head-h:58px}
+  .announce{padding:0 14px;font-size:12px;gap:8px}
+  .announce-more{display:none}
+  .header-inner{padding:0 14px;gap:12px}
+  .logo-text{font-size:16px}
+  .nav{display:none}
+  .search-box input{width:120px;font-size:12px}
+  .btn-ghost{padding:0 10px;font-size:12px}
+  .wrap{padding:0 14px}
+  .hero-inner{padding:30px 14px 34px}
+  .hero h1{font-size:30px}
+  .hero-art{height:230px}
+  .art-card{width:158px;right:10px;bottom:10px;padding:10px 12px}
+  .hero-stats{gap:20px}
+  .overview,.article{padding:20px 18px}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .card-body h3{font-size:14px}
+  .card-desc{font-size:12px}
+  .updates li{flex-wrap:wrap;gap:6px 10px;padding:11px 14px}
+  .upd-time{flex:0 0 66px}
+  .upd-text{flex:1 1 100%;font-size:12.5px}
+  .news-item{grid-template-columns:100px minmax(0,1fr);gap:12px}
+  .news-item img{height:70px}
+  .cats{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+  .comments{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr;gap:22px}
+  .footer-inner{padding:30px 14px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" id="announce">
+  <span class="dot" aria-hidden="true"></span>
+  <div class="announce-list">
+    <span><b>新番</b>《深海信号》第 9 集今日 20:00 上线</span>
+    <span><b>国漫</b>《山海骑鲸录》第二季定档 11 月 28 日</span>
+    <span><b>榜单</b>本周追番热度榜更新，共 12 部新进榜</span>
+    <span><b>档案</b>《雾港夜航》制作手记新增 3 篇</span>
+  </div>
+  <a class="announce-more" href="#updates">全部动态 →</a>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="/#top" aria-label="91砰砰动漫网首页">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5f6d"/><stop offset="1" stop-color="#ffa45b"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="5" width="36" height="30" rx="9" fill="url(#lg1)" opacity="0.16"/>
+        <rect x="2" y="5" width="36" height="30" rx="9" fill="none" stroke="url(#lg1)" stroke-width="2"/>
+        <path d="M15 13.5 L15 26.5 L27 20 Z" fill="url(#lg1)"/>
+        <circle cx="31" cy="12" r="3" fill="#4fd1c5"/>
+      </svg>
+      <span class="logo-text">91砰砰<em>动漫网</em></span>
+    </a>
+    <nav class="nav" aria-label="主题导航">
+      <a class="on" href="#top">首页</a>
+      <a href="#featured">精选番剧</a>
+      <a href="#updates">追更动态</a>
+      <a href="#cats">分类索引</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#board">热榜</a>
+      <a href="#comments">社区</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <input id="siteSearch" type="search" placeholder="搜番剧 / 类型 / 制作组" aria-label="站内搜索番剧、类型或制作组">
+        <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="#a8b3cc" stroke-width="2"/><path d="M13 13l4 4" stroke="#a8b3cc" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <span class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></span>
+      <a class="btn-ghost" href="#guide">新手指南</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="hero-tag">◆ 新番追更 · 国漫解析 · 类型档案</span>
+      <h1><span class="grad">91砰砰动漫网</span></h1>
+      <p class="hero-desc">
+        把当季新番、国漫连载与经典补番放在同一套档案体系里：<b>每部作品都有类型标签、更新节奏和可查的看点摘要</b>，
+        从《深海信号》这类悬疑新番到《山海骑鲸录》这类神话国漫，都能按类型、制作组和播出时段快速定位，再决定要不要追。
+      </p>
+      <div class="hero-cta">
+        <a class="btn-main" href="#featured">查看精选番剧 →</a>
+        <a class="btn-sub" href="#updates">今日更新 12 条</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>486<i>部</i></strong>在档番剧档案</div>
+        <div><strong>32<i>部</i></strong>本季同步追更</div>
+        <div><strong>1.8<i>万</i></strong>条社区短评</div>
+        <div><strong>11<i>类</i></strong>题材分类索引</div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-frame">
+        <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1b2540"/><stop offset="1" stop-color="#101728"/>
+            </linearGradient>
+            <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff5f6d" stop-opacity=".85"/><stop offset="1" stop-color="#ffa45b" stop-opacity=".2"/>
+            </linearGradient>
+          </defs>
+          <rect width="520" height="340" fill="url(#sky)"/>
+          <circle cx="400" cy="70" r="58" fill="url(#glow)" opacity=".55"/>
+          <circle cx="400" cy="70" r="26" fill="#ffcc66" opacity=".8"/>
+          <path d="M0 250 Q90 200 180 236 T360 224 T520 258 L520 340 L0 340 Z" fill="#16203a"/>
+          <path d="M0 282 Q120 244 240 272 T520 288 L520 340 L0 340 Z" fill="#111a2e"/>
+          <g stroke="#4fd1c5" stroke-width="1.2" opacity=".5">
+            <path d="M40 96 L40 130 M30 108 L50 108"/>
+            <path d="M120 60 L120 84 M111 72 L129 72"/>
+            <path d="M470 150 L470 174 M461 162 L479 162"/>
+          </g>
+          <g opacity=".9">
+            <rect x="60" y="150" width="86" height="58" rx="8" fill="#1e2740" stroke="#2a3450"/>
+            <rect x="72" y="162" width="62" height="6" rx="3" fill="#ff5f6d" opacity=".8"/>
+            <rect x="72" y="176" width="46" height="5" rx="2.5" fill="#7aa2ff" opacity=".55"/>
+            <rect x="72" y="188" width="54" height="5" rx="2.5" fill="#7aa2ff" opacity=".35"/>
+          </g>
+          <g opacity=".9">
+            <rect x="300" y="150" width="96" height="64" rx="8" fill="#1e2740" stroke="#2a3450"/>
+            <circle cx="322" cy="176" r="12" fill="none" stroke="#ffa45b" stroke-width="2"/>
+            <path d="M319 170 L329 176 L319 182 Z" fill="#ffa45b"/>
+            <rect x="342" y="168" width="42" height="5" rx="2.5" fill="#a8b3cc" opacity=".6"/>
+            <rect x="342" y="180" width="30" height="5" rx="2.5" fill="#a8b3cc" opacity=".35"/>
+          </g>
+        </svg>
+      </div>
+      <div class="art-badge">
+        <b>今晚 20:00</b>
+        《深海信号》第 9 集 · 悬疑
+      </div>
+      <div class="art-card">
+        <h4>今日更新节奏</h4>
+        <ul>
+          <li><span>新番连载</span><span>5 部</span></li>
+          <li><span>国漫更新</span><span>4 部</span></li>
+          <li><span>档案补录</span><span>3 篇</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 主体三栏门户 -->
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道索引 -->
+    <aside class="channels" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <a href="#cats">新番连载 <i>32</i></a>
+      <a href="#cats">国漫专区 <i>78</i></a>
+      <a href="#cats">悬疑推理 <i>41</i></a>
+      <a href="#cats">奇幻冒险 <i>66</i></a>
+      <a href="#cats">日常治愈 <i>53</i></a>
+      <a href="#cats">科幻机甲 <i>29</i></a>
+      <a href="#cats">热血竞技 <i>37</i></a>
+      <div class="grp">
+        <a href="#deep">类型解析 <i>解读</i></a>
+        <a href="#guide">观看顺序 <i>指南</i></a>
+        <a href="#board">热度榜单 <i>周更</i></a>
+        <a href="#comments">社区短评 <i>1.8w</i></a>
+        <a href="#news">行业动态 <i>6</i></a>
+      </div>
+    </aside>
+
+    <!-- 中间主内容 -->
+    <main class="main">
+
+      <!-- 1. 主题领域概览 -->
+      <section class="section" id="overview">
+        <div class="sec-head">
+          <h2>当季动漫领域概览 <span class="sub">2026 年 11 月档期</span></h2>
+        </div>
+        <div class="overview">
+          <p>
+            当前动漫内容大致分成三条主线：<strong>日本新番同步连载</strong>、<strong>国产动画长线连载</strong>，以及<strong>经典补番与剧场版</strong>。
+            新番一侧以 12 集左右的季番为主，节奏是每周固定一天更新一集，悬疑与奇幻题材在这一档期集中上线；
+            国漫一侧多为半年番或年番，更新频率稳定在每周一集，神话改编和都市异能是今年占比最高的两个方向。
+          </p>
+          <p>
+            具体到本季值得关注的作品，悬疑向有《深海信号》《雾港夜航》，前者用深海科考站做封闭空间推理，后者偏冷色调都市谜案；
+            奇幻向有《山海骑鲸录》第二季与《烬土行舟》，前者走神话地理设定，后者是末世公路结构。
+            补番一侧，《星轨列车》《玻璃温室》这类完结作品适合一次看完，不必等更。
+          </p>
+          <p>
+            判断一部作品值不值得投入时间，通常看三个维度：<span class="hl">更新是否稳定</span>、<span class="hl">类型是否对味</span>、<span class="hl">单集信息密度</span>。
+            季番前 3 集决定了整部的叙事基调，国漫则常在第 8 到 12 集进入主线爆发期。本季新番平均单集 24 分钟，国漫多在 18 到 22 分钟之间，
+            追更前可以先按这两个时长规划自己的观看节奏。
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="section" id="featured">
+        <div class="sec-head">
+          <h2>精选番剧推荐 <span class="sub">按本季热度与口碑筛选</span></h2>
+          <a class="sec-more" href="#board">查看完整榜单 →</a>
+        </div>
+        <div class="cards" id="featuredGrid">
+
+          <article class="card" data-search="深海信号 悬疑 科幻 新番">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shenhai-xinhao11/400/300" width="400" height="300" loading="lazy" alt="深海信号动画封面，深海科考站与潜水器">
+              <span class="rank">热度 9.4</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">深海信号</a></h3>
+              <div class="card-tags"><span class="tag hot">悬疑</span><span class="tag">科幻</span><span class="tag mint">新番</span></div>
+              <p class="card-desc">深海科考站断联七天，六名船员各自隐瞒一段通讯记录。全程封闭空间推理，每集结尾抛出一条新线索，适合喜欢逐帧找细节的观众。</p>
+              <div class="card-meta"><span>每周三 20:00 更新</span><span class="score">9.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="山海骑鲸录 国漫 奇幻 神话">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shanhai-qijing22/400/300" width="400" height="300" loading="lazy" alt="山海骑鲸录国漫封面，巨鲸与山海地图">
+              <span class="rank">热度 9.2</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">山海骑鲸录 第二季</a></h3>
+              <div class="card-tags"><span class="tag hot">国漫</span><span class="tag">神话</span><span class="tag">冒险</span></div>
+              <p class="card-desc">以《山海经》地理为骨架的航海冒险，第二季把主战场挪到北冥海域。制作组保留了手绘水墨背景，鲸群迁徙那场戏是本季目前最高完成度段落。</p>
+              <div class="card-meta"><span>11 月 28 日定档</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="雾港夜航 悬疑 都市 推理">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/wugang-yehang33/400/300" width="400" height="300" loading="lazy" alt="雾港夜航封面，夜雾中的港口与货轮">
+              <span class="rank">热度 8.9</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">雾港夜航</a></h3>
+              <div class="card-tags"><span class="tag">悬疑</span><span class="tag">都市</span><span class="tag mint">连载中</span></div>
+              <p class="card-desc">港口调度员在夜班记录里发现一艘不存在的货轮编号。冷色调画面配低频音效，节奏偏慢但伏笔密度高，适合习惯两集连看的观众。</p>
+              <div class="card-meta"><span>每周五 22:00 更新</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="烬土行舟 奇幻 末世 公路">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/jintu-xingzhou44/400/300" width="400" height="300" loading="lazy" alt="烬土行舟封面，末世荒原上的改装车队">
+              <span class="rank">热度 8.7</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">烬土行舟</a></h3>
+              <div class="card-tags"><span class="tag">奇幻</span><span class="tag">末世</span><span class="tag">公路</span></div>
+              <p class="card-desc">沙化世界里一支车队往北寻找最后的水源，每集一个驿站、一段交易。单元剧结构对新人友好，从任意一集切入都能看懂。</p>
+              <div class="card-meta"><span>每周日 19:00 更新</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="星轨列车 科幻 治愈 完结">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/xinggui-lieche55/400/300" width="400" height="300" loading="lazy" alt="星轨列车封面，穿越星空的列车车厢">
+              <span class="rank">补番 9.0</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">星轨列车</a></h3>
+              <div class="card-tags"><span class="tag mint">已完结</span><span class="tag">科幻</span><span class="tag">治愈</span></div>
+              <p class="card-desc">一列驶向银河尽头的列车，每站下车的乘客带走一个未完成的心愿。全 12 集，适合一次看完，第 9 集的站台长镜头是本作口碑转折点。</p>
+              <div class="card-meta"><span>全 12 集 · 已完结</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="玻璃温室 日常 治愈 校园">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/boli-wenshi66/400/300" width="400" height="300" loading="lazy" alt="玻璃温室封面，校园植物园玻璃房">
+              <span class="rank">补番 8.8</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">玻璃温室</a></h3>
+              <div class="card-tags"><span class="tag mint">已完结</span><span class="tag">日常</span><span class="tag">校园</span></div>
+              <p class="card-desc">植物社四名成员守着快被拆除的旧温室过完一个夏天。没有强冲突，靠对话和光线撑起氛围，适合睡前一次看两集。</p>
+              <div class="card-meta"><span>全 13 集 · 已完结</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="铁穹战线 机甲 热血 战斗">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/tieqiong-zhanxian77/400/300" width="400" height="300" loading="lazy" alt="铁穹战线封面，巨型机甲与城市天际线">
+              <span class="rank">热度 8.6</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">铁穹战线</a></h3>
+              <div class="card-tags"><span class="tag hot">机甲</span><span class="tag">热血</span><span class="tag">战斗</span></div>
+              <p class="card-desc">驾驶员与机体的同步率决定战场存活率，前三集就把主角推到同步率 0 的绝境。战斗分镜偏写实，机设细节值得暂停看。</p>
+              <div class="card-meta"><span>每周一 21:30 更新</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="青禾剑歌 国漫 古风 热血">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/qinghe-jiange88/400/300" width="400" height="300" loading="lazy" alt="青禾剑歌封面，古风剑客与竹林">
+              <span class="rank">热度 8.5</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">青禾剑歌</a></h3>
+              <div class="card-tags"><span class="tag hot">国漫</span><span class="tag">古风</span><span class="tag">武侠</span></div>
+              <p class="card-desc">门派被灭后少年带着半部剑谱下山，走的是传统武侠复仇线。武戏用长镜头，第 6 集的竹林对剑是目前讨论最集中的一场。</p>
+              <div class="card-meta"><span>每周四 18:00 更新</span><span class="score">8.5</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="回声档案 悬疑 单元剧 推理">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/huisheng-dangan99/400/300" width="400" height="300" loading="lazy" alt="回声档案封面，旧录音带与档案柜">
+              <span class="rank">热度 8.4</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">回声档案</a></h3>
+              <div class="card-tags"><span class="tag">悬疑</span><span class="tag">单元剧</span><span class="tag mint">新番</span></div>
+              <p class="card-desc">声音修复师每集还原一段旧录音，从中听出被掩盖的事件。单元结构清晰，主线藏在每集片尾的十秒杂音里。</p>
+              <div class="card-meta"><span>每周六 20:30 更新</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="球场第九局 热血 竞技 棒球">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/qiuchang-dijiuju10/400/300" width="400" height="300" loading="lazy" alt="球场第九局封面，棒球场夜景与投手">
+              <span class="rank">热度 8.3</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">球场第九局</a></h3>
+              <div class="card-tags"><span class="tag">热血</span><span class="tag">竞技</span><span class="tag">棒球</span></div>
+              <p class="card-desc">弱旅高中棒球队的最后一个夏天，主角是替补席上从未上场的投手。比赛流程还原度不错，规则解说对新手友好。</p>
+              <div class="card-meta"><span>每周二 19:30 更新</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="夜市食光 日常 美食 治愈">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/yeshi-shiguang11/400/300" width="400" height="300" loading="lazy" alt="夜市食光封面，夜市摊位与暖色灯光">
+              <span class="rank">热度 8.1</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">夜市食光</a></h3>
+              <div class="card-tags"><span class="tag mint">已完结</span><span class="tag">日常</span><span class="tag">美食</span></div>
+              <p class="card-desc">一家夜市小摊每晚只做一道菜，客人带着各自的心事来。短篇结构，单集 15 分钟，适合碎片时间。</p>
+              <div class="card-meta"><span>全 10 集 · 已完结</span><span class="score">8.1</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 / 动态 -->
+      <section class="section" id="updates">
+        <div class="sec-head">
+          <h2>最新更新与追更动态 <span class="sub">2026 年 11 月 25 日</span></h2>
+        </div>
+        <ul class="updates">
+          <li><span class="upd-time">今天 20:00</span><span class="upd-name">深海信号</span><span class="upd-text">第 9 集上线，科考站第二舱段解封，通讯记录出现第七个声音</span><span class="upd-ep">第 9 集</span></li>
+          <li><span class="upd-time">今天 18:00</span><span class="upd-name">青禾剑歌</span><span class="upd-text">第 14 集更新，竹林对剑后续揭晓，师门旧案线索落地</span><span class="upd-ep">第 14 集</span></li>
+          <li><span class="upd-time">今天 12:30</span><span class="upd-name">回声档案</span><span class="upd-text">第 5 集上线，片尾十秒杂音首次出现可辨认的人名</span><span class="upd-ep">第 5 集</span></li>
+          <li><span class="upd-time">今天 10:10</span><span class="upd-name">山海骑鲸录</span><span class="upd-text">第二季定档 11 月 28 日，官方放出北冥海域 90 秒预告</span><span class="upd-ep">定档</span></li>
+          <li><span class="upd-time">昨天 22:00</span><span class="upd-name">雾港夜航</span><span class="upd-text">第 7 集更新，不存在的货轮编号在旧调度系统里被查到</span><span class="upd-ep">第 7 集</span></li>
+          <li><span class="upd-time">昨天 19:30</span><span class="upd-name">球场第九局</span><span class="upd-text">第 10 集更新，替补投手首次登板，投满三局</span><span class="upd-ep">第 10 集</span></li>
+          <li><span class="upd-time">11 月 23 日</span><span class="upd-name">烬土行舟</span><span class="upd-text">第 11 集更新，车队抵达第四个驿站，交易对象身份反转</span><span class="upd-ep">第 11 集</span></li>
+          <li><span class="upd-time">11 月 22 日</span><span class="upd-name">铁穹战线</span><span class="upd-text">第 8 集更新，同步率归零的解决方式公布，机体改修完成</span><span class="upd-ep">第 8 集</span></li>
+          <li><span class="upd-time">11 月 21 日</span><span class="upd-name">雾港夜航</span><span class="upd-text">制作手记更新第 3 篇，公开港口夜景的实景取景地</span><span class="upd-ep">手记</span></li>
+          <li><span class="upd-time">11 月 20 日</span><span class="upd-name">星轨列车</span><span class="upd-text">剧场版特别篇上线，补完第 9 集站台乘客的后续</span><span class="upd-ep">特别篇</span></li>
+          <li><span class="upd-time">11 月 18 日</span><span class="upd-name">夜市食光</span><span class="upd-text">番外短篇上线，共 3 段，单段 6 分钟</span><span class="upd-ep">番外</span></li>
+          <li><span class="upd-time">11 月 16 日</span><span class="upd-name">玻璃温室</span><span class="upd-text">蓝光合集开放预约，含 4 段未播出的社团日常</span><span class="upd-ep">合集</span></li>
+        </ul>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="section" id="cats">
+        <div class="sec-head">
+          <h2>按题材分类索引 <span class="sub">11 个主要方向</span></h2>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#featured"><b>悬疑推理</b><span>深海信号 · 雾港夜航 · 回声档案</span></a>
+          <a class="cat" href="#featured"><b>奇幻冒险</b><span>山海骑鲸录 · 烬土行舟</span></a>
+          <a class="cat" href="#featured"><b>科幻机甲</b><span>铁穹战线 · 星轨列车</span></a>
+          <a class="cat" href="#featured"><b>国漫专区</b><span>山海骑鲸录 · 青禾剑歌</span></a>
+          <a class="cat" href="#featured"><b>日常治愈</b><span>玻璃温室 · 夜市食光</span></a>
+          <a class="cat" href="#featured"><b>热血竞技</b><span>球场第九局 · 铁穹战线</span></a>
+          <a class="cat" href="#featured"><b>古风武侠</b><span>青禾剑歌 · 剑谱残卷</span></a>
+          <a class="cat" href="#featured"><b>单元剧集</b><span>回声档案 · 夜市食光</span></a>
+          <a class="cat" href="#featured"><b>校园群像</b><span>玻璃温室 · 球场第九局</span></a>
+          <a class="cat" href="#featured"><b>新番连载</b><span>本季同步追更 32 部</span></a>
+          <a class="cat" href="#featured"><b>完结补番</b><span>星轨列车 · 玻璃温室</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="section" id="deep">
+        <div class="sec-head">
+          <h2>深度解析：本季类型差异与观看价值判断</h2>
+        </div>
+        <article class="article">
+          <h3>悬疑类的两种写法：封闭空间与城市谜案 <em>以深海信号、雾港夜航为例</em></h3>
+          <p>
+            《深海信号》属于典型的<strong>封闭空间推理</strong>：出场人物固定，场景不离开科考站，所有冲突来自信息不对等。
+            这类作品的优势是节奏可控，一集解一个疑点，观众能跟着线索走；劣势是中期容易疲劳，如果第 6 到 8 集还在原地打转，追更意愿会明显下降。
+            本作目前更新到第 9 集，正好处在信息集中释放的位置，第二舱段解封后新增的第七个声音，把原本六人结构直接打乱。
+          </p>
+          <p>
+            《雾港夜航》走的是<strong>城市谜案</strong>路线，场景开放、人物流动，线索藏在日常调度记录里。
+            它不像封闭空间那样依赖单点爆发，而是靠长线伏笔堆叠，所以观感更慢。判断这类作品值不值得追，可以看两个指标：
+          </p>
+          <ul>
+            <li><strong>伏笔回收率</strong>：前五集抛出的疑点，到第十集前是否已回收三成以上，回收太少说明叙事在拖。</li>
+            <li><strong>信息密度</strong>：单集有效信息是否超过三条，低于这个量级通常意味着大量空镜和重复对话。</li>
+          </ul>
+          <div class="quote">同样是悬疑，封闭空间适合两集连看找线索，城市谜案更适合一周一集慢慢积累，选错节奏容易觉得闷。</div>
+
+          <h3>国漫的连载结构：半年番与年番的差别</h3>
+          <p>
+            国漫这一侧，《山海骑鲸录》第二季属于<strong>半年番</strong>结构，24 集左右讲完一个完整篇章，主线推进明确；
+            《青禾剑歌》更接近<strong>长线连载</strong>，单集信息量偏小，但世界观铺得开。
+            两者的观看策略完全不同：半年番可以整季追，长线连载更适合攒一段时间再看，避免单集内容太薄带来的空落感。
+          </p>
+          <p>
+            《山海骑鲸录》最值得关注的是它的<strong>地理设定</strong>。第一季以南山经为骨架，第二季换到北冥海域，鲸群迁徙、海市、冰原三个场景对应不同的叙事功能。
+            制作组保留了手绘水墨背景，这在当前国产动画里不算主流做法，成本高但辨识度强。第二季定档 11 月 28 日，预告里出现的冰原长镜头是目前讨论最多的部分。
+          </p>
+          <ul>
+            <li><strong>半年番</strong>：24 集左右，主线集中，适合整季连追，中途掉队影响不大。</li>
+            <li><strong>年番</strong>：50 集以上，日常与主线交替，适合长期跟，但需要容忍阶段性的低信息集。</li>
+            <li><strong>季番</strong>：12 集左右，日本新番主流，单集密度高，前三集定基调。</li>
+          </ul>
+
+          <h3>单集时长与观看节奏的匹配</h3>
+          <p>
+            本季新番平均单集 24 分钟，国漫多在 18 到 22 分钟，短篇单元剧如《夜市食光》单集只有 15 分钟。
+            时长直接决定观看方式：24 分钟适合晚上完整看一集，15 分钟适合通勤或午休。
+            如果你同时追五部以上，建议按更新日分散，避免同一天堆三四集导致注意力下降。
+          </p>
+          <p>
+            另一个常被忽略的维度是<strong>声优与配乐</strong>。《深海信号》用低频环境音替代配乐，压迫感强；
+            《玻璃温室》几乎全靠钢琴与自然声，观感松弛。同一类型下，音效风格往往比画面更能决定你适不适应。
+          </p>
+
+          <h3>补番的判断标准：完结作品怎么挑</h3>
+          <p>
+            完结作品的优势是一次看完、不用等更，劣势是缺少社区同步讨论。
+            《星轨列车》全 12 集，第 9 集站台长镜头是口碑转折点，适合一次刷完；《玻璃温室》13 集，节奏平缓，适合分几天看。
+            挑补番作品时，可以优先看<strong>结局完成度</strong>：是否有明确收束、是否留下未解释的主线。结局收得干净的作品，补番体验通常更好。
+          </p>
+          <p>
+            最后提醒一点：本季多部作品在第 8 到 12 集进入主线爆发期，如果你的追更列表超过八部，建议先砍掉两部低信息密度的，
+            把时间留给真正在推进主线的作品。追番这件事，看得完比看得多更重要。
+          </p>
+        </article>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="section" id="guide">
+        <div class="sec-head">
+          <h2>观看顺序与投入判断指南 <span class="sub">从入坑到稳定追更</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="num">01</span>
+            <h4>先按类型定方向</h4>
+            <p>确定自己这阵子想看悬疑、奇幻还是日常。类型不对，制作再好也容易看不下去。先从分类索引里挑一个方向，别一次铺开五六个题材。</p>
+          </div>
+          <div class="step">
+            <span class="num">02</span>
+            <h4>用前三集试水</h4>
+            <p>季番前三集决定叙事基调。看完三集还提不起兴趣，基本可以放弃；国漫可以把试水线放到第八集，主线通常在这之后才真正展开。</p>
+          </div>
+          <div class="step">
+            <span class="num">03</span>
+            <h4>看更新是否稳定</h4>
+            <p>周更稳定的作品追起来省心，频繁延期的作品容易断掉情绪。更新节奏在每部作品的卡片信息里都能看到。</p>
+          </div>
+          <div class="step">
+            <span class="num">04</span>
+            <h4>比较同类作品</h4>
+            <p>同类型里挑两部对比着看，一部封闭空间、一部城市谜案，很快就能判断自己更吃哪种叙事结构。</p>
+          </div>
+          <div class="step">
+            <span class="num">05</span>
+            <h4>完结作品一次看完</h4>
+            <p>补番优先选结局收得干净的作品。一次看完能保住情绪连贯性，也不会被剧透打断。</p>
+          </div>
+          <div class="step">
+            <span class="num">06</span>
+            <h4>控制同时追更数量</h4>
+            <p>同时追四到六部是比较舒服的区间。超过八部，单集注意力会明显下降，最后往往哪部都没看完。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section" id="faq">
+        <div class="sec-head">
+          <h2>常见问题 <span class="sub">新观众最常搜的 6 个问题</span></h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>新番一般多久更新一集？</summary>
+            <div class="ans">日本新番主流是周更，一部季番 12 集左右，固定在某一天更新一集，整季跨度约三个月。遇到节假日或制作调整会有延期，通常提前一周在更新动态里标注。国漫的周更节奏类似，但集数更多，半年番 24 集、年番 50 集以上都很常见。</div>
+          </details>
+          <details>
+            <summary>《深海信号》和《雾港夜航》有什么区别？</summary>
+            <div class="ans">两部都是悬疑，但结构完全不同。《深海信号》是封闭空间推理，人物固定、场景不出科考站，一集解一个疑点，节奏紧凑；《雾港夜航》是城市谜案，场景开放、伏笔长线堆叠，观感更慢。想看高强度推理解谜选前者，想慢慢积累线索选后者。</div>
+          </details>
+          <details>
+            <summary>第一次接触国漫，从哪部开始看比较好？</summary>
+            <div class="ans">如果喜欢神话冒险，从《山海骑鲸录》第一季开始，世界观清晰、画面辨识度高；如果偏好传统武侠，可以看《青禾剑歌》，复仇主线明确，武戏长镜头是亮点。两部都不需要前置知识，直接看即可。</div>
+          </details>
+          <details>
+            <summary>悬疑类作品的评判标准通常是什么？</summary>
+            <div class="ans">主要看三点：伏笔回收率、单集信息密度、结局完成度。前五集抛出的疑点到第十集前应回收三成以上；单集有效信息低于三条通常意味着在拖节奏；结局是否收束干净，直接决定整部作品的口碑走向。</div>
+          </details>
+          <details>
+            <summary>季番和半年番在追更体验上有什么不同？</summary>
+            <div class="ans">季番 12 集，单集信息密度高，前三集定基调，适合短周期集中追；半年番 24 集左右，主线推进更从容，中途掉队一两集影响不大。季番容易一口气看完，半年番更适合长期跟，两种节奏适合不同的观看习惯。</div>
+          </details>
+          <details>
+            <summary>完结作品值得补吗，怎么挑？</summary>
+            <div class="ans">值得，尤其适合不想等更的观众。挑的时候优先看结局完成度：《星轨列车》全 12 集收束干净，《玻璃温室》13 集节奏平缓适合分几天看。尽量避开结局留大量未解主线的作品，补番体验会差很多。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section" id="comments">
+        <div class="sec-head">
+          <h2>社区短评 <span class="sub">近 30 天 · 精选 16 条</span></h2>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ff8b95">鲸</span><span class="cmt-name">鲸落不夜</span><span class="cmt-time">今天 21:12</span></div><p class="cmt-txt">《深海信号》第 9 集那个第七个声音，倒回去听三遍才确认不是杂音，编剧是真敢埋。</p><div class="cmt-like"><span>👍 86</span><span>回复 12</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffcc66">南</span><span class="cmt-name">南屿旧船</span><span class="cmt-time">今天 20:48</span></div><p class="cmt-txt">雾港夜航前五集确实慢，但第六集开始调度记录串起来之后就好看了，建议别弃太早。</p><div class="cmt-like"><span>👍 63</span><span>回复 8</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6fe0d4">竹</span><span class="cmt-name">竹林第七剑</span><span class="cmt-time">今天 19:30</span></div><p class="cmt-txt">青禾剑歌第 14 集竹林对剑收尾比预期好，长镜头没剪碎，武指这次在线。</p><div class="cmt-like"><span>👍 51</span><span>回复 6</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#9fb6ff">山</span><span class="cmt-name">山海一页</span><span class="cmt-time">今天 17:05</span></div><p class="cmt-txt">山海骑鲸录第二季预告的冰原镜头太顶了，水墨背景能保持到这个精度不容易，等 28 号。</p><div class="cmt-like"><span>👍 94</span><span>回复 15</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffa45b">烬</span><span class="cmt-name">烬土拾荒者</span><span class="cmt-time">昨天 23:40</span></div><p class="cmt-txt">烬土行舟单元剧结构真的友好，我从第 7 集开始看的，完全没障碍，回头补前面也不费劲。</p><div class="cmt-like"><span>👍 42</span><span>回复 4</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ff8b95">铁</span><span class="cmt-name">铁穹机师</span><span class="cmt-time">昨天 22:18</span></div><p class="cmt-txt">铁穹战线机设细节确实多，暂停看推进器那几帧，写实路线做得挺用心。就是同步率归零那个设定有点强行。</p><div class="cmt-like"><span>👍 37</span><span>回复 9</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6fe0d4">玻</span><span class="cmt-name">玻璃温室守夜</span><span class="cmt-time">昨天 21:02</span></div><p class="cmt-txt">玻璃温室第 11 集那段黄昏光，看得人心里发闷，日常番能做到这个情绪浓度不容易。</p><div class="cmt-like"><span>👍 58</span><span>回复 5</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffcc66">星</span><span class="cmt-name">星轨末班车</span><span class="cmt-time">11 月 24 日 20:15</span></div><p class="cmt-txt">星轨列车第 9 集站台长镜头，我看了四遍。补番党建议一次刷完，断在最揪心的地方真的难受。</p><div class="cmt-like"><span>👍 121</span><span>回复 23</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#9fb6ff">回</span><span class="cmt-name">回声修复中</span><span class="cmt-time">11 月 24 日 18:36</span></div><p class="cmt-txt">回声档案片尾那十秒杂音真的有人名，戴上耳机调大音量能听出来，这设计太阴了。</p><div class="cmt-like"><span>👍 77</span><span>回复 18</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffa45b">球</span><span class="cmt-name">九局替补席</span><span class="cmt-time">11 月 23 日 21:50</span></div><p class="cmt-txt">球场第九局规则解说做得不错，我完全不懂棒球也能跟上，替补投手登板那集确实燃。</p><div class="cmt-like"><span>👍 46</span><span>回复 7</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ff8b95">夜</span><span class="cmt-name">夜市第三摊</span><span class="cmt-time">11 月 23 日 19:12</span></div><p class="cmt-txt">夜市食光番外太短了，六分钟一段还没进入状态就结束了。正片倒是挺下饭。</p><div class="cmt-like"><span>👍 29</span><span>回复 3</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6fe0d4">追</span><span class="cmt-name">追番不睡觉</span><span class="cmt-time">11 月 22 日 23:30</span></div><p class="cmt-txt">本季同时追了七部，确实有点撑。按更新日分散之后好多了，周一周三周五各两部，周二周四留空。</p><div class="cmt-like"><span>👍 68</span><span>回复 11</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffcc66">雾</span><span class="cmt-name">雾里看番</span><span class="cmt-time">11 月 21 日 22:08</span></div><p class="cmt-txt">雾港夜航的配乐有点抢戏，低频太满了，戴耳机看会累。剧情我倒觉得还行，就是音效需要调小。</p><div class="cmt-like"><span>👍 33</span><span>回复 6</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#9fb6ff">北</span><span class="cmt-name">北冥有鱼</span><span class="cmt-time">11 月 20 日 20:44</span></div><p class="cmt-txt">山海骑鲸录第一季我把地理设定对着《山海经》查了一遍，制作组确实做了功课，不是随便编的。</p><div class="cmt-like"><span>👍 89</span><span>回复 14</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffa45b">青</span><span class="cmt-name">青禾旧事</span><span class="cmt-time">11 月 19 日 18:20</span></div><p class="cmt-txt">青禾剑歌前半段节奏有点散，主线到第八集才清晰。优点是武戏真不错，缺点是文戏偏弱。</p><div class="cmt-like"><span>👍 41</span><span>回复 8</span></div></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ff8b95">深</span><span class="cmt-name">深海第七舱</span><span class="cmt-time">11 月 18 日 21:36</span></div><p class="cmt-txt">深海信号如果最后两集收不回来，前面这么多伏笔就白铺了。目前看编剧手里还有牌，先信一手。</p><div class="cmt-like"><span>👍 55</span><span>回复 10</span></div></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section" id="news">
+        <div class="sec-head">
+          <h2>相关资讯 <span class="sub">近 30 天动漫动态</span></h2>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-shanhai28/600/400" width="600" height="400" loading="lazy" alt="山海骑鲸录第二季定档发布会现场">
+            <div>
+              <h4><a href="#news">《山海骑鲸录》第二季定档 11 月 28 日，北冥海域篇章开启</a></h4>
+              <p>官方放出 90 秒预告，首次公开冰原场景与鲸群迁徙长镜头，第二季共 24 集，按半年番结构播出。</p>
+              <span class="news-date">2026-11-25</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-shenhai09/600/400" width="600" height="400" loading="lazy" alt="深海信号第九集剧照，科考站舱段">
+            <div>
+              <h4><a href="#news">《深海信号》第 9 集上线，科考站第二舱段解封</a></h4>
+              <p>本集新增第七个通讯声音，六人结构被打乱。制作组同步公开该集分镜稿，共 142 个镜头。</p>
+              <span class="news-date">2026-11-25</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-wugangshouji/600/400" width="600" height="400" loading="lazy" alt="雾港夜航制作手记发布现场">
+            <div>
+              <h4><a href="#news">《雾港夜航》制作手记更新第 3 篇，公开港口夜景取景地</a></h4>
+              <p>手记披露夜景参考了三个实际港口，音效团队用低频环境音替代配乐，以强化压迫感。</p>
+              <span class="news-date">2026-11-21</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-xinggui-te/600/400" width="600" height="400" loading="lazy" alt="星轨列车剧场版特别篇海报">
+            <div>
+              <h4><a href="#news">《星轨列车》剧场版特别篇上线，补完站台乘客后续</a></h4>
+              <p>特别篇聚焦第 9 集站台长镜头中的三名乘客，片长 26 分钟，为完结后的独立补充内容。</p>
+              <span class="news-date">2026-11-20</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-jintu11/600/400" width="600" height="400" loading="lazy" alt="烬土行舟第十一集剧照，末世驿站">
+            <div>
+              <h4><a href="#news">《烬土行舟》第 11 集驿站交易反转，单元剧结构获好评</a></h4>
+              <p>本集交易对象身份反转成为讨论焦点，观众普遍认为单元结构对新观众友好，可从任意一集切入。</p>
+              <span class="news-date">2026-11-23</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-qinghe14/600/400" width="600" height="400" loading="lazy" alt="青禾剑歌第十四集竹林对剑剧照">
+            <div>
+              <h4><a href="#news">《青禾剑歌》第 14 集竹林对剑收尾，师门旧案线索落地</a></h4>
+              <p>本集武戏采用长镜头，未做碎片化剪辑，是目前本作讨论度最高的一场动作戏。</p>
+              <span class="news-date">2026-11-25</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section" id="related">
+        <div class="sec-head">
+          <h2>延伸方向推荐 <span class="sub">按题材与结构延伸</span></h2>
+        </div>
+        <div class="rel-tags">
+          <a href="#featured"><b>封闭空间推理</b> · 单场景高密度解谜</a>
+          <a href="#featured"><b>城市谜案</b> · 长线伏笔堆叠</a>
+          <a href="#featured"><b>神话地理设定</b> · 山海经改编</a>
+          <a href="#featured"><b>末世公路单元剧</b> · 一集一驿站</a>
+          <a href="#featured"><b>写实机甲战斗</b> · 机设细节向</a>
+          <a href="#featured"><b>古风长镜头武戏</b> · 武侠复仇线</a>
+          <a href="#featured"><b>短篇美食日常</b> · 单集 15 分钟</a>
+          <a href="#featured"><b>校园群像治愈</b> · 无强冲突叙事</a>
+          <a href="#featured"><b>声音驱动叙事</b> · 录音还原结构</a>
+          <a href="#featured"><b>棒球规则科普</b> · 竞技入门友好</a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：热门榜单 -->
+      <section class="section" id="board">
+        <div class="sec-head">
+          <h2>本周追番热度榜 <span class="sub">2026-11-19 至 2026-11-25</span></h2>
+        </div>
+        <ul class="board">
+          <li><span class="no">1</span><span class="bn">深海信号</span><span class="bt">悬疑 · 第 9 集</span><span class="bv">9.4</span></li>
+          <li><span class="no">2</span><span class="bn">山海骑鲸录 第二季</span><span class="bt">国漫 · 定档</span><span class="bv">9.2</span></li>
+          <li><span class="no">3</span><span class="bn">星轨列车</span><span class="bt">科幻 · 补番</span><span class="bv">9.0</span></li>
+          <li><span class="no">4</span><span class="bn">雾港夜航</span><span class="bt">悬疑 · 第 7 集</span><span class="bv">8.9</span></li>
+          <li><span class="no">5</span><span class="bn">玻璃温室</span><span class="bt">日常 · 补番</span><span class="bv">8.8</span></li>
+          <li><span class="no">6</span><span class="bn">烬土行舟</span><span class="bt">奇幻 · 第 11 集</span><span class="bv">8.7</span></li>
+          <li><span class="no">7</span><span class="bn">铁穹战线</span><span class="bt">机甲 · 第 8 集</span><span class="bv">8.6</span></li>
+          <li><span class="no">8</span><span class="bn">青禾剑歌</span><span class="bt">国漫 · 第 14 集</span><span class="bv">8.5</span></li>
+          <li><span class="no">9</span><span class="bn">回声档案</span><span class="bt">悬疑 · 第 5 集</span><span class="bv">8.4</span></li>
+          <li><span class="no">10</span><span class="bn">球场第九局</span><span class="bt">竞技 · 第 10 集</span><span class="bv">8.3</span></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="aside" aria-label="辅助栏">
+      <div class="aside-card">
+        <h3>今日更新速览</h3>
+        <ol class="aside-list">
+          <li><span class="idx">1</span><a href="#updates">深海信号 第 9 集<span class="m">今天 20:00 · 悬疑</span></a></li>
+          <li><span class="idx">2</span><a href="#updates">青禾剑歌 第 14 集<span class="m">今天 18:00 · 古风</span></a></li>
+          <li><span class="idx">3</span><a href="#updates">回声档案 第 5 集<span class="m">今天 12:30 · 单元剧</span></a></li>
+          <li><span class="idx">4</span><a href="#updates">山海骑鲸录 定档预告<span class="m">今天 10:10 · 国漫</span></a></li>
+          <li><span class="idx">5</span><a href="#updates">雾港夜航 第 7 集<span class="m">昨天 22:00 · 悬疑</span></a></li>
+        </ol>
+      </div>
+
+      <div class="aside-card">
+        <h3>热门标签</h3>
+        <div class="aside-tags">
+          <a href="#featured">封闭空间推理</a>
+          <a href="#featured">山海经改编</a>
+          <a href="#featured">末世公路</a>
+          <a href="#featured">机甲写实</a>
+          <a href="#featured">单元剧</a>
+          <a href="#featured">古风武侠</a>
+          <a href="#featured">治愈日常</a>
+          <a href="#featured">声音叙事</a>
+          <a href="#featured">竞技入门</a>
+        </div>
+      </div>
+
+      <div class="aside-card">
+        <h3>档案数据</h3>
+        <div class="aside-stat"><span>在档番剧</span><b>486 部</b></div>
+        <div class="aside-stat"><span>本季同步</span><b>32 部</b></div>
+        <div class="aside-stat"><span>题材分类</span><b>11 类</b></div>
+        <div class="aside-stat"><span>社区短评</span><b>18,472 条</b></div>
+        <p class="aside-note">作品条目、评分与更新节奏由编辑团队每日整理，评分基于社区近 30 天反馈综合得出。</p>
+      </div>
+
+      <div class="aside-card">
+        <h3>补番速选</h3>
+        <ol class="aside-list">
+          <li><span class="idx">1</span><a href="#featured">星轨列车<span class="m">全 12 集 · 结局收束干净</span></a></li>
+          <li><span class="idx">2</span><a href="#featured">玻璃温室<span class="m">全 13 集 · 适合分天看</span></a></li>
+          <li><span class="idx">3</span><a href="#featured">夜市食光<span class="m">全 10 集 · 单集 15 分钟</span></a></li>
+        </ol>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="/#top" aria-label="91砰砰动漫网首页">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <defs>
+              <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ff5f6d"/><stop offset="1" stop-color="#ffa45b"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="5" width="36" height="30" rx="9" fill="url(#lg2)" opacity="0.16"/>
+            <rect x="2" y="5" width="36" height="30" rx="9" fill="none" stroke="url(#lg2)" stroke-width="2"/>
+            <path d="M15 13.5 L15 26.5 L27 20 Z" fill="url(#lg2)"/>
+            <circle cx="31" cy="12" r="3" fill="#4fd1c5"/>
+          </svg>
+          <span class="logo-text">91砰砰<em>动漫网</em></span>
+        </a>
+        <p>聚焦新番追更与国漫解析的视频品牌站点，用类型标签、更新节奏和看点摘要整理每一部在档作品，帮你在有限时间里挑到真正想看的番。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <a href="#featured">精选番剧</a>
+        <a href="#updates">追更动态</a>
+        <a href="#cats">分类索引</a>
+        <a href="#board">热度榜单</a>
+      </div>
+      <div class="foot-col">
+        <h4>阅读与指南</h4>
+        <a href="#deep">类型深度解析</a>
+        <a href="#guide">观看顺序指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#related">延伸方向</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#comments">社区短评</a>
+        <a href="#news">相关资讯</a>
+        <a href="#overview">当季概览</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91砰砰动漫网 · 本站作品条目、评分与更新信息由编辑团队整理，评分基于社区近 30 天反馈综合得出。</span>
+      <span>页面内容为示例编排，具体播出时间以各作品官方公告为准。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var fb = document.getElementById('searchFeedback');
+  var grid = document.getElementById('featuredGrid');
+  if(!input || !grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  function reset(){
+    cards.forEach(function(c){ c.style.display = ''; });
+    fb.textContent = '';
+    fb.classList.remove('show');
+  }
+
+  function run(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){ reset(); return; }
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = (c.getAttribute('data-search') || '') + ' ' + c.textContent.toLowerCase();
+      if(text.toLowerCase().indexOf(q) > -1){
+        c.style.display = '';
+        hit++;
+      }else{
+        c.style.display = 'none';
+      }
+    });
+    if(hit === 0){
+      fb.textContent = '未找到「' + input.value.trim() + '」，试试“悬疑”“国漫”或“机甲”';
+      fb.classList.add('show');
+    }else{
+      fb.textContent = '找到 ' + hit + ' 部相关作品';
+      fb.classList.add('show');
+    }
+  }
+
+  var timer = null;
+  input.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(run, 160);
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      run();
+      var first = cards.filter(function(c){ return c.style.display !== 'none'; })[0];
+      if(first){
+        first.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+    }
+    if(e.key === 'Escape'){ input.value=''; reset(); }
+  });
+})();
+</script>
+</body>
+                                                 </html>
